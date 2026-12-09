@@ -1,0 +1,11 @@
+# Python 3.13 - versions used to build and execute the notebooks
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1   # must match to load the pickled models
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+requests==2.34.2
+streamlit>=1.36       # app (st.container(border=True))
+jupyterlab

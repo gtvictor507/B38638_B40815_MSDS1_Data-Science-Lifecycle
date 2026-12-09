@@ -1,0 +1,1848 @@
+{
+  "run_utc": "2026-12-09T07:35:46+00:00",
+  "source": "https://search.worldbank.org/api/v2/wds",
+  "window": [
+    "2000-01-01",
+    "2023-12-31"
+  ],
+  "note": "Deterministic: API sorted by docdt desc; no random sampling.",
+  "queries": [
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Uganda",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 64,
+      "retrieved": 64
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Uganda",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 125,
+      "retrieved": 125
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Uganda",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 820,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Uganda",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 81,
+      "retrieved": 81
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Uganda",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 77,
+      "retrieved": 77
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Uganda",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 219,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Kenya",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 52,
+      "retrieved": 52
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Kenya",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 254,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Kenya",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 1725,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Kenya",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 138,
+      "retrieved": 138
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Kenya",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 141,
+      "retrieved": 141
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Kenya",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 224,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Tanzania",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 30,
+      "retrieved": 30
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Tanzania",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 89,
+      "retrieved": 89
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Tanzania",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 675,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Tanzania",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 33,
+      "retrieved": 33
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Tanzania",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 73,
+      "retrieved": 73
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Tanzania",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 115,
+      "retrieved": 115
+    },
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Rwanda",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 49,
+      "retrieved": 49
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Rwanda",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 120,
+      "retrieved": 120
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Rwanda",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 526,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Rwanda",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 41,
+      "retrieved": 41
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Rwanda",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 39,
+      "retrieved": 39
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Rwanda",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 210,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Burundi",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 34,
+      "retrieved": 34
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Burundi",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 73,
+      "retrieved": 73
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Burundi",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 225,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Burundi",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 50,
+      "retrieved": 50
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Burundi",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 50,
+      "retrieved": 50
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Burundi",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 153,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "child_mortality",
+      "country": "Global",
+      "qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\"",
+      "api_total": 4460,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "immunization",
+      "country": "Global",
+      "qterm": "immunization OR vaccination OR measles OR DPT",
+      "api_total": 13566,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "water_sanitation",
+      "country": "Global",
+      "qterm": "\"drinking water\" OR sanitation OR WASH",
+      "api_total": 78890,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "maternal_birth",
+      "country": "Global",
+      "qterm": "\"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\"",
+      "api_total": 4684,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "health_financing",
+      "country": "Global",
+      "qterm": "\"health expenditure\" OR \"out-of-pocket\" OR \"health financing\"",
+      "api_total": 11528,
+      "retrieved": 150
+    },
+    {
+      "pass": "focus",
+      "theme": "fertility",
+      "country": "Global",
+      "qterm": "fertility OR \"family planning\" OR \"population and development\"",
+      "api_total": 12103,
+      "retrieved": 150
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ABW",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AFG",
+      "api_total": 1139,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AGO",
+      "api_total": 585,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ALB",
+      "api_total": 707,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AND",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ARE",
+      "api_total": 12,
+      "retrieved": 12
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ARG",
+      "api_total": 1128,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ARM",
+      "api_total": 1024,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ASM",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ATG",
+      "api_total": 19,
+      "retrieved": 19
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AUS",
+      "api_total": 38,
+      "retrieved": 38
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AUT",
+      "api_total": 13,
+      "retrieved": 13
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "AZE",
+      "api_total": 640,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BDI",
+      "api_total": 446,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BEL",
+      "api_total": 16,
+      "retrieved": 16
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BEN",
+      "api_total": 560,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BFA",
+      "api_total": 704,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BGD",
+      "api_total": 2149,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BGR",
+      "api_total": 255,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BHR",
+      "api_total": 14,
+      "retrieved": 14
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BHS",
+      "api_total": 14,
+      "retrieved": 14
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BIH",
+      "api_total": 653,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BLR",
+      "api_total": 223,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BLZ",
+      "api_total": 151,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BMU",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BOL",
+      "api_total": 502,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BRA",
+      "api_total": 2210,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BRB",
+      "api_total": 28,
+      "retrieved": 28
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BRN",
+      "api_total": 10,
+      "retrieved": 10
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BTN",
+      "api_total": 309,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "BWA",
+      "api_total": 175,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CAF",
+      "api_total": 271,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CAN",
+      "api_total": 17,
+      "retrieved": 17
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CHE",
+      "api_total": 17,
+      "retrieved": 17
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CHL",
+      "api_total": 153,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CHN",
+      "api_total": 5197,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CIV",
+      "api_total": 526,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CMR",
+      "api_total": 569,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "COD",
+      "api_total": 726,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "COG",
+      "api_total": 339,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "COL",
+      "api_total": 837,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "COM",
+      "api_total": 169,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CPV",
+      "api_total": 138,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CRI",
+      "api_total": 181,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CUB",
+      "api_total": 5,
+      "retrieved": 5
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CUW",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CYM",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CYP",
+      "api_total": 23,
+      "retrieved": 23
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "CZE",
+      "api_total": 42,
+      "retrieved": 42
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DEU",
+      "api_total": 18,
+      "retrieved": 18
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DJI",
+      "api_total": 335,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DMA",
+      "api_total": 64,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DNK",
+      "api_total": 15,
+      "retrieved": 15
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DOM",
+      "api_total": 358,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "DZA",
+      "api_total": 57,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ECU",
+      "api_total": 367,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "EGY",
+      "api_total": 853,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ERI",
+      "api_total": 76,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ESP",
+      "api_total": 17,
+      "retrieved": 17
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "EST",
+      "api_total": 42,
+      "retrieved": 42
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ETH",
+      "api_total": 1871,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "FIN",
+      "api_total": 15,
+      "retrieved": 15
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "FJI",
+      "api_total": 50,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "FRA",
+      "api_total": 18,
+      "retrieved": 18
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "FRO",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "FSM",
+      "api_total": 33,
+      "retrieved": 33
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GAB",
+      "api_total": 154,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GBR",
+      "api_total": 20,
+      "retrieved": 20
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GEO",
+      "api_total": 1025,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GHA",
+      "api_total": 1202,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GIB",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GIN",
+      "api_total": 372,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GMB",
+      "api_total": 309,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GNB",
+      "api_total": 259,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GNQ",
+      "api_total": 16,
+      "retrieved": 16
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GRC",
+      "api_total": 19,
+      "retrieved": 19
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GRD",
+      "api_total": 66,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GRL",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GTM",
+      "api_total": 195,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GUM",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "GUY",
+      "api_total": 189,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "HKG",
+      "api_total": 12,
+      "retrieved": 12
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "HND",
+      "api_total": 476,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "HRV",
+      "api_total": 406,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "HTI",
+      "api_total": 558,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "HUN",
+      "api_total": 81,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IDN",
+      "api_total": 2062,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IMN",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IND",
+      "api_total": 8166,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IRL",
+      "api_total": 5,
+      "retrieved": 5
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IRN",
+      "api_total": 140,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "IRQ",
+      "api_total": 568,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ISL",
+      "api_total": 9,
+      "retrieved": 9
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ISR",
+      "api_total": 19,
+      "retrieved": 19
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ITA",
+      "api_total": 20,
+      "retrieved": 20
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "JAM",
+      "api_total": 288,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "JOR",
+      "api_total": 437,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "JPN",
+      "api_total": 77,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KAZ",
+      "api_total": 377,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KEN",
+      "api_total": 2189,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KGZ",
+      "api_total": 1158,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KHM",
+      "api_total": 859,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KIR",
+      "api_total": 182,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KNA",
+      "api_total": 21,
+      "retrieved": 21
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KOR",
+      "api_total": 70,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "KWT",
+      "api_total": 12,
+      "retrieved": 12
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LAO",
+      "api_total": 875,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LBN",
+      "api_total": 690,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LBR",
+      "api_total": 703,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LBY",
+      "api_total": 20,
+      "retrieved": 20
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LCA",
+      "api_total": 159,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LIE",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LKA",
+      "api_total": 1008,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LSO",
+      "api_total": 348,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LTU",
+      "api_total": 53,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LUX",
+      "api_total": 14,
+      "retrieved": 14
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "LVA",
+      "api_total": 87,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MAC",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MAF",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MAR",
+      "api_total": 625,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MCO",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MDA",
+      "api_total": 508,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MDG",
+      "api_total": 669,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MDV",
+      "api_total": 320,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MEX",
+      "api_total": 611,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MHL",
+      "api_total": 99,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MKD",
+      "api_total": 356,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MLI",
+      "api_total": 595,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MLT",
+      "api_total": 16,
+      "retrieved": 16
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MMR",
+      "api_total": 332,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MNE",
+      "api_total": 151,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MNG",
+      "api_total": 357,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MNP",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MOZ",
+      "api_total": 1477,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MRT",
+      "api_total": 245,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MUS",
+      "api_total": 89,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MWI",
+      "api_total": 1134,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "MYS",
+      "api_total": 69,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NAM",
+      "api_total": 35,
+      "retrieved": 35
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NCL",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NER",
+      "api_total": 709,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NGA",
+      "api_total": 2113,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NIC",
+      "api_total": 413,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NLD",
+      "api_total": 33,
+      "retrieved": 33
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NOR",
+      "api_total": 25,
+      "retrieved": 25
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NPL",
+      "api_total": 1117,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NRU",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "NZL",
+      "api_total": 18,
+      "retrieved": 18
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "OMN",
+      "api_total": 6,
+      "retrieved": 6
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PAK",
+      "api_total": 2361,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PAN",
+      "api_total": 267,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PER",
+      "api_total": 786,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PHL",
+      "api_total": 1314,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PLW",
+      "api_total": 7,
+      "retrieved": 7
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PNG",
+      "api_total": 356,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "POL",
+      "api_total": 280,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PRI",
+      "api_total": 13,
+      "retrieved": 13
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PRK",
+      "api_total": 2,
+      "retrieved": 2
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PRT",
+      "api_total": 18,
+      "retrieved": 18
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PRY",
+      "api_total": 187,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PSE",
+      "api_total": 1101,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "PYF",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "QAT",
+      "api_total": 10,
+      "retrieved": 10
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ROU",
+      "api_total": 617,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "RUS",
+      "api_total": 364,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "RWA",
+      "api_total": 765,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SAU",
+      "api_total": 21,
+      "retrieved": 21
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SDN",
+      "api_total": 286,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SEN",
+      "api_total": 780,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SGP",
+      "api_total": 32,
+      "retrieved": 32
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SLB",
+      "api_total": 235,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SLE",
+      "api_total": 599,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SLV",
+      "api_total": 208,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SMR",
+      "api_total": 7,
+      "retrieved": 7
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SOM",
+      "api_total": 433,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SRB",
+      "api_total": 395,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SSD",
+      "api_total": 198,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "STP",
+      "api_total": 124,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SUR",
+      "api_total": 40,
+      "retrieved": 40
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SVK",
+      "api_total": 61,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SVN",
+      "api_total": 30,
+      "retrieved": 30
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SWE",
+      "api_total": 18,
+      "retrieved": 18
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SWZ",
+      "api_total": 206,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SXM",
+      "api_total": 117,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SYC",
+      "api_total": 58,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "SYR",
+      "api_total": 22,
+      "retrieved": 22
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TCA",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TCD",
+      "api_total": 342,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TGO",
+      "api_total": 337,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "THA",
+      "api_total": 182,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TJK",
+      "api_total": 1013,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TKM",
+      "api_total": 21,
+      "retrieved": 21
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TLS",
+      "api_total": 358,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TON",
+      "api_total": 175,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TTO",
+      "api_total": 42,
+      "retrieved": 42
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TUN",
+      "api_total": 531,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TUR",
+      "api_total": 887,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TUV",
+      "api_total": 55,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "TZA",
+      "api_total": 870,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "UGA",
+      "api_total": 1100,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "UKR",
+      "api_total": 610,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "URY",
+      "api_total": 208,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "USA",
+      "api_total": 72,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "UZB",
+      "api_total": 678,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VCT",
+      "api_total": 66,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VEN",
+      "api_total": 36,
+      "retrieved": 36
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VGB",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VIR",
+      "api_total": 0,
+      "retrieved": 0
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VNM",
+      "api_total": 3432,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "VUT",
+      "api_total": 131,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "WSM",
+      "api_total": 273,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "XKX",
+      "api_total": 352,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "YEM",
+      "api_total": 949,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ZAF",
+      "api_total": 144,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ZMB",
+      "api_total": 790,
+      "retrieved": 50
+    },
+    {
+      "pass": "all_countries",
+      "theme": "all_themes",
+      "country": "ZWE",
+      "api_total": 295,
+      "retrieved": 50
+    }
+  ],
+  "all_country_qterm": "\"under-five mortality\" OR \"child mortality\" OR \"child survival\" OR immunization OR vaccination OR measles OR DPT OR \"drinking water\" OR sanitation OR WASH OR \"skilled birth attendance\" OR \"maternal health\" OR \"safe delivery\" OR \"health expenditure\" OR \"out-of-pocket\" OR \"health financing\" OR fertility OR \"family planning\" OR \"population and development\"",
+  "countries_without_iso2": [],
+  "countries_with_zero_documents": [
+    "ABW",
+    "AND",
+    "ASM",
+    "BMU",
+    "CUW",
+    "CYM",
+    "FRO",
+    "GIB",
+    "GRL",
+    "GUM",
+    "IMN",
+    "LIE",
+    "MAC",
+    "MAF",
+    "MCO",
+    "MNP",
+    "NCL",
+    "NRU",
+    "PYF",
+    "TCA",
+    "VGB",
+    "VIR"
+  ],
+  "raw_records": 11939,
+  "duplicates_removed": 1751,
+  "dropped_short_text": 5124,
+  "collected_documents": 5064,
+  "filter_steps": {
+    "fewer than 2 health terms": 2613,
+    "off-topic document type": 334,
+    "duplicate abstract": 271
+  },
+  "final_documents": 1846,
+  "filtered_utc": "2026-12-09T07:46:48+00:00"
+}
