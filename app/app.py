@@ -161,7 +161,7 @@ def main():
 
     if obs.u5mr < res_now["pred"]:
         st.info(f"{countries[iso3]}'s observed U5MR ({obs.u5mr:.1f}) is below what its measured inputs predict "
-                f"({res_now['pred']:.1f}): it outperforms its investments, as all five East African countries do (Part B). "
+                f"({res_now['pred']:.1f}): it outperforms its investments, as all five East African countries do. "
                 "Use the model for the *direction and size of changes* between scenarios rather than the absolute level.")
     hist = clean[clean.iso3 == iso3][["year", "u5mr"]].set_index("year").rename(columns={"u5mr": "Observed U5MR"})
     hist["SDG target"] = SDG_TARGET
