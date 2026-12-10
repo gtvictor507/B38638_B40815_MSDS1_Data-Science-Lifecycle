@@ -22,6 +22,11 @@ sys.path.insert(0, str(ROOT / "src"))          # the pickled models need statkit
 ACCESS = "B38638_B40815"
 SDG_TARGET = 25.0
 FEATURES = ["log_che_pc", "oop", "water", "sanit", "sba", "sba_reported", "dpt", "measles", "tfr", "year_index", "ssa"]
+# Newer survey values for skilled birth attendance that are not yet in the WDI download.
+# Offered as an option in the sidebar (off by default, so results match the report).
+SBA_UPDATES = {
+    "UGA": (86.0, 2022, "WHO African Region country profile 2024 (UDHS 2022)"),
+}
 LEVERS = {   # lever -> (column, step, label, text theme)
     "Immunisation (DPT & measles)": (("dpt", "measles"), 10, "+10 points DPT and measles coverage", "immunization"),
     "Skilled birth attendance":     (("sba",), 10, "+10 points births attended by skilled staff", "maternal_birth"),
@@ -56,6 +61,12 @@ def scenario_row(base: pd.Series, **changes) -> pd.DataFrame:
     r["wash_index"] = (r["water"] + r["sanit"]) / 2
     r["sba_reported"] = 1
     return pd.DataFrame([r])
+
+
+def sba_last_measured(clean: pd.DataFrame, iso3: str):
+    """Year and value of the last skilled-birth-attendance survey (before carry-forward)."""
+    m = clean[(clean.iso3 == iso3) & (clean.sba_reported == 1)].sort_values("year")
+    return (int(m.year.iloc[-1]), float(m.sba.iloc[-1])) if len(m) else (None, None)
 
 
 def predict(rec, stat, row: pd.DataFrame):
@@ -129,6 +140,16 @@ def main():
                             format_func=lambda c: countries[c])
         latest = clean[clean.iso3 == iso3].sort_values("year").ffill().iloc[-1]
         st.caption(f"Starting values: latest available data ({int(latest.year)}).")
+        sba_year, sba_val = sba_last_measured(clean, iso3)
+        if sba_year is not None and sba_year < int(latest.year):
+            st.info(f"Skilled birth attendance was last measured in **{sba_year}** ({sba_val:.1f}%); "
+                    f"later years carry that value forward.")
+        if iso3 in SBA_UPDATES:
+            new_val, new_year, source = SBA_UPDATES[iso3]
+            if st.checkbox(f"Use the {new_year} survey value for skilled birth attendance ({new_val:.0f}%)",
+                           value=False, help=f"Source: {source}. Not yet in the World Bank data."):
+                latest = latest.copy()
+                latest["sba"] = new_val
         st.header("2. Set a scenario")
         year = st.slider("Year", 2019, 2030, 2023)
         che = st.number_input("Health spending per capita (US$)", 1.0, 15000.0, float(round(latest.che_pc, 1)), step=5.0)
@@ -150,12 +171,21 @@ def main():
     # ---------------- prediction output
     st.subheader(f"Prediction: {countries[iso3]}, {year}")
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Predicted U5MR (scenario)", f"{res['pred']:.1f}",
-              f"{res['pred'] - res_now['pred']:+.1f} vs current inputs", delta_color="inverse")
+    change = res["pred"] - res_now["pred"]
+    if abs(change) < 0.05:     # nothing moved: no arrow
+        c1.metric("Predicted U5MR (scenario)", f"{res['pred']:.1f}")
+        c1.caption("Same as current inputs: move a slider to compare a scenario.")
+    else:
+        c1.metric("Predicted U5MR (scenario)", f"{res['pred']:.1f}",
+                  f"{change:+.1f} vs current inputs", delta_color="inverse")
     c2.metric("95% prediction interval", f"{res['lo']:.0f} – {res['hi']:.0f}")
-    c3.metric("SDG 3.2 target", f"{SDG_TARGET:.0f}", f"gap {res['pred'] - SDG_TARGET:+.1f}", delta_color="inverse")
     obs = clean[(clean.iso3 == iso3)].sort_values("year").iloc[-1]
-    c4.metric(f"Observed U5MR ({int(obs.year)})", f"{obs.u5mr:.1f}")
+    c3.metric("SDG 3.2 target", f"{SDG_TARGET:.0f}",
+              f"predicted gap {res['pred'] - SDG_TARGET:+.1f}", delta_color="inverse")
+    c3.caption("Predicted gap: scenario prediction minus 25.")
+    c4.metric(f"Observed U5MR ({int(obs.year)})", f"{obs.u5mr:.1f}",
+              f"observed gap {obs.u5mr - SDG_TARGET:+.1f}", delta_color="inverse")
+    c4.caption("Observed gap: latest observed value minus 25.")
     st.caption(f"Recommended model: monotone gradient boosting. Statistical model (Gamma GLM) for comparison: "
                f"{res['glm']:.1f}. Predictions are associations learned from 196 countries, 2000–2018, not causal effects.")
 
